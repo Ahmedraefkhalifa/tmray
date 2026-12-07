@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خيرات النخيل | أجود أنواع البلح الفاخر - محصول الموسم الجديد</title>
+    
+    <!-- استدعاء خط "تجوال" (Tajawal) من جوجل لإعطاء طابع عربي عصري وأنيق -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- استدعاء مكتبة Tailwind CSS للتصميم السريع والمتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- إعدادات الألوان والخطوط المخصصة -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        date: {
+                            950: '#231109', // بني داكن جداً (لون التمر الفاخر)
+                            900: '#3B1E10', // بني التمر الأساسي
+                            800: '#542C18', // بني دافئ
+                            700: '#703D22',
+                            600: '#8C4E2C',
+                        },
+                        gold: {
+                            400: '#E5C158',
+                            500: '#D4AF37', // ذهبي ملكي
+                            600: '#B59226',
+                        },
+                        sand: {
+                            50: '#FDFBF7',  // خلفية كريمية فاتحة جداً
+                            100: '#F7F1E5', // لون الرمال الدافئة
+                            200: '#EDE0C9',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تأثيرات إضافية بسيطة لجمال التصميم */
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #FDFBF7;
+            color: #231109;
+        }
+        
+        .hero-pattern {
+            background-color: #3B1E10;
+            background-image: radial-gradient(rgba(212, 175, 55, 0.12) 1.5px, transparent 1.5px), radial-gradient(rgba(212, 175, 55, 0.08) 1.5px, #3B1E10 1.5px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-date-950">
+
+    <!-- =====================================================================
+         القائمة العلوية (Navbar)
+         ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-sand-50/95 backdrop-blur-md border-b border-sand-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- الشعار (Logo) - يمكنك تغيير اسم المتجر هنا -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-2xl bg-date-900 text-gold-500 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                    <!-- أيقونة نخلة / تمر SVG -->
+                    <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M13 8c0-2.76-2.46-5-5.5-5S2 5.24 2 8h2l1-1 1 1h4"/>
+                        <path d="M13 7.14A5.82 5.82 0 0 1 16.5 6c3.04 0 5.5 2.24 5.5 5h-3l-1-1-1 1h-3"/>
+                        <path d="M5.89 9.71c-2.15 2.15-2.3 5.47-.35 7.43l4.24-4.25.7-.7.71-.71 2.12-2.12c-1.95-1.96-5.27-1.8-7.42.35z"/>
+                        <path d="M11 15.5c.5 2.5-.17 4.5-1 6.5h4c2-5.5-.5-12-1-14"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-xl sm:text-2xl font-black text-date-900 block leading-none">خيرات النخيل</span>
+                    <span class="text-xs text-date-700 font-medium">محصول الموسم الجديد</span>
+                </div>
+            </a>
+
+            <!-- روابط سريعة للشاشات الكبيرة -->
+            <nav class="hidden md:flex items-center gap-8 text-date-800 font-bold">
+                <a href="#features" class="hover:text-gold-600 transition-colors">لماذا بلحنا؟</a>
+                <a href="#packages" class="hover:text-gold-600 transition-colors">العبوات والأسعار</a>
+                <a href="#order-section" class="hover:text-gold-600 transition-colors">اطلب الآن</a>
+            </nav>
+
+            <!-- زر الطلب السريع في الهيدر -->
+            <a href="#order-section" class="bg-date-900 hover:bg-date-800 text-gold-400 font-bold px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all text-sm sm:text-base flex items-center gap-2">
+                <span>اطلب حصتك</span>
+                <svg class="w-4 h-4 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         القسم الرئيسي (Hero Section)
+         ===================================================================== -->
+    <section class="hero-pattern text-sand-50 relative overflow-hidden py-16 sm:py-24">
+        <!-- لمسة إضاءة ذهبية في الخلفية -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- النص الرئيسي -->
+                <div class="lg:col-span-7 text-center lg:text-right space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-date-800/80 border border-gold-500/30 text-gold-400 text-sm font-bold shadow-sm">
+                        <span class="w-2.5 h-2.5 rounded-full bg-gold-500 animate-pulse"></span>
+                        <span>بشائر الخير وصلت • قطفة هذا الموسم الطازجة</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-tight text-white">
+                        أجود أنواع <span class="text-gold-400">البلح الفاخر</span>.. من قلب النخيل إلى باب بيتك
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-sand-200 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        استمتع بمذاق الطبيعة الأصيل وحلاوة التمر الطازج. تم قطفه بعناية فائقة وفرزه حبة بحبة ليصلك طازجاً ونظيفاً في عبوات محكمة الغلق بوزن <strong>1 كيلو</strong> و <strong>5 كيلو</strong>.
+                    </p>
+
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#packages" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gold-500 hover:bg-gold-400 text-date-950 font-black text-lg shadow-xl shadow-gold-500/20 transition-all transform hover:-translate-y-1 text-center">
+                            اختر عبوتك واطلب الآن
+                        </a>
+                        <a href="#features" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-date-800/70 hover:bg-date-800 text-sand-100 border border-sand-200/20 font-bold text-lg transition-all text-center">
+                            تعرف على جودة محصولنا
+                        </a>
+                    </div>
+
+                    <!-- شريط ثقة مصغر -->
+                    <div class="pt-6 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-sand-200/90 font-medium">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>الدفع عند الاستلام</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>فرز أول ممتاز</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-gold-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span>توصيل سريع لجميع المحافظات</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة عرض مرئية للمنتج (صورة البلح مع شارة الموسم) -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- إطار ذهبي زخرفي -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-gold-500 to-date-600 rounded-3xl transform rotate-3 opacity-40"></div>
+                        
+                        <div class="relative bg-date-800 rounded-3xl p-4 border border-gold-500/30 shadow-2xl">
+                            <!-- يمكنك استبدال رابط الصورة أدناه بصورة حقيقية لمنتجك -->
+                            <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-date-900">
+                                <img 
+                                    src="https://images.unsplash.com/photo-1596560548464-f010549b84d7?auto=format&fit=crop&w=800&q=80" 
+                                    onerror="this.src='https://placehold.co/800x600/3B1E10/E5C158?text=%D8%A8%D9%84%D8%AD+%D9%81%D8%A7%D8%AE%D8%B1+%D8%B7%D8%A7%D8%B2%D8%AC'"
+                                    alt="بلح فاخر محصول الموسم الجديد" 
+                                    class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                                >
+                                <div class="absolute top-3 right-3 bg-date-950/90 backdrop-blur-sm text-gold-400 px-3 py-1.5 rounded-xl text-xs font-extrabold border border-gold-500/40">
+                                    ★ جودة مضمونة 100%
+                                </div>
+                            </div>
+
+                            <!-- تفاصيل سريعة أسفل الصورة -->
+                            <div class="mt-4 flex items-center justify-between px-2 pb-1">
+                                <div>
+                                    <h3 class="text-white font-bold text-lg">بلح الموسم الفاخر</h3>
+                                    <p class="text-sand-200/80 text-sm">متوفر عبوات 1 كجم و 5 كجم</p>
+                                </div>
+                                <div class="text-left">
+                                    <span class="block text-xs text-gold-400">يبدأ من</span>
+                                    <span class="text-2xl font-black text-white" id="hero-starting-price">120 ج.م</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         قسم المميزات (لماذا تختار بلحنا؟)
+         ===================================================================== -->
+    <section id="features" class="py-16 sm:py-24 bg-sand-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold-600 font-extrabold text-sm tracking-wider uppercase">الجودة أولاً</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-date-900 mt-2">لماذا يفضل عملاؤنا محصولنا؟</h2>
+                <p class="text-date-700 mt-3 text-lg">نهتم بأدق التفاصيل بداية من جني الثمار من النخيل وحتى تغليفها ووصولها إلى مائدتك.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- ميزة 1 -->
+                <div class="bg-white p-7 rounded-3xl border border-sand-200 shadow-sm card-hover">
+                    <div class="w-14 h-14 rounded-2xl bg-sand-100 text-date-900 flex items-center justify-center mb-5">
+                        <svg class="w-7 h-7 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-date-900 mb-2">محصول طازج 100%</h3>
+                    <p class="text-date-700 text-sm leading-relaxed">قطفة الموسم الجديد مباشرة من مزارعنا، بدون تخزين من أعوام سابقة للحفاظ على الطراوة والمذاق الغني.</p>
+                </div>
+
+                <!-- ميزة 2 -->
+                <div class="bg-white p-7 rounded-3xl border border-sand-200 shadow-sm card-hover">
+                    <div class="w-14 h-14 rounded-2xl bg-sand-100 text-date-900 flex items-center justify-center mb-5">
+                        <svg class="w-7 h-7 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-date-900 mb-2">فرز وتعبئة بعناية</h3>
+                    <p class="text-date-700 text-sm leading-relaxed">يتم فرز الثمار يدوياً لاستبعاد أي حبة غير مطابقة، وتعبئتها في عبوات صحية تحافظ على نظافتها وجودتها.</p>
+                </div>
+
+                <!-- ميزة 3 -->
+                <div class="bg-white p-7 rounded-3xl border border-sand-200 shadow-sm card-hover">
+                    <div class="w-14 h-14 rounded-2xl bg-sand-100 text-date-900 flex items-center justify-center mb-5">
+                        <svg class="w-7 h-7 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-date-900 mb-2">طبيعي بدون إضافات</h3>
+                    <p class="text-date-700 text-sm leading-relaxed">خالي تماماً من أي مواد حافظة أو سكريات مضافة؛ حلاوة طبيعية 100% غنية بالألياف والمعادن المفيدة.</p>
+                </div>
+
+                <!-- ميزة 4 -->
+                <div class="bg-white p-7 rounded-3xl border border-sand-200 shadow-sm card-hover">
+                    <div class="w-14 h-14 rounded-2xl bg-sand-100 text-date-900 flex items-center justify-center mb-5">
+                        <svg class="w-7 h-7 text-gold-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-extrabold text-date-900 mb-2">توصيل سريع لباب البيت</h3>
+                    <p class="text-date-700 text-sm leading-relaxed">نشحن طلبك في أسرع وقت أينما كنت، مع إمكانية معاينة العبوة والتأكد من جودتها عند الاستلام.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         قسم الباقات والأسعار (عبوة 1 كيلو وعبوة 5 كيلو)
+         ===================================================================== -->
+    <section id="packages" class="py-16 sm:py-24 bg-sand-100 border-y border-sand-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold-600 font-extrabold text-sm">عروض الموسم المتاحة</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-date-900 mt-2">اختر العبوة المناسبة لاحتياجك</h2>
+                <p class="text-date-700 mt-3 text-lg">وفرنا لك خيارين مرنين سواء للتجربة والاستخدام اليومي أو للتخزين والعائلات الكبيرة.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                
+                <!-- البطاقة الأولى: عبوة 1 كيلو -->
+                <div class="bg-white rounded-3xl p-8 border-2 border-sand-200 shadow-lg flex flex-col justify-between card-hover relative">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3.5 py-1 rounded-full bg-sand-100 text-date-800 text-sm font-bold">للتجربة والاستخدام اليومي</span>
+                            <span class="text-3xl">🌴</span>
+                        </div>
+                        
+                        <h3 class="text-2xl sm:text-3xl font-black text-date-900">عبوة 1 كيلو صافي</h3>
+                        <p class="text-date-600 mt-2 text-sm">مثالية لتذوق جودة محصولنا الجديد أو للضيافة السريعة.</p>
+                        
+                        <!-- السعر (يتم تحديثه تلقائياً من إعدادات الجافاسكريبت بالأسفل) -->
+                        <div class="my-6 pb-6 border-b border-sand-200 flex items-baseline gap-2">
+                            <span class="text-4xl sm:text-5xl font-black text-date-900" id="display-price-1kg">120</span>
+                            <span class="text-lg font-bold text-date-700">جنيه مصري</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-date-800 font-medium mb-8">
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-green-100 text-green-700 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>وزن صافي 1000 جرام (1 كيلو)</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-green-100 text-green-700 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>عبوة محكمة الغلق لحفظ الطراوة</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-green-100 text-green-700 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>فرز أول طازج من قطفة الموسم</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-green-100 text-green-700 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>الدفع كاش عند الاستلام</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button type="button" onclick="selectPackageAndScroll('1kg')" class="w-full py-4 px-6 rounded-2xl bg-sand-100 hover:bg-date-900 text-date-900 hover:text-gold-400 font-black text-lg border-2 border-date-900 transition-all cursor-pointer">
+                        اطلب عبوة 1 كيلو الآن
+                    </button>
+                </div>
+
+                <!-- البطاقة الثانية: عبوة 5 كيلو (الأكثر توفيراً) -->
+                <div class="bg-date-900 text-sand-50 rounded-3xl p-8 border-2 border-gold-500 shadow-2xl flex flex-col justify-between card-hover relative">
+                    <!-- شارة الأكثر طلباً وتوفيراً -->
+                    <div class="absolute -top-4 left-6 bg-gold-500 text-date-950 font-black text-sm px-4 py-1.5 rounded-full shadow-md">
+                        ★ الأكثر توفيراً وطلباً
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-4 mt-1">
+                            <span class="px-3.5 py-1 rounded-full bg-date-800 text-gold-400 text-sm font-bold border border-gold-500/30">العبوة العائلية الكبيرة</span>
+                            <span class="text-3xl">👑</span>
+                        </div>
+                        
+                        <h3 class="text-2xl sm:text-3xl font-black text-white">عبوة 5 كيلو (كرتونة التوفير)</h3>
+                        <p class="text-sand-200/80 mt-2 text-sm">الخيار الأذكى للعائلات ومحبي التمر طوال العام بسعر مخفض.</p>
+                        
+                        <!-- السعر (يتم تحديثه تلقائياً من إعدادات الجافاسكريبت بالأسفل) -->
+                        <div class="my-6 pb-6 border-b border-date-700 flex items-baseline gap-2">
+                            <span class="text-4xl sm:text-5xl font-black text-gold-400" id="display-price-5kg">550</span>
+                            <span class="text-lg font-bold text-sand-200">جنيه مصري</span>
+                            <span class="mr-auto text-xs bg-gold-500/20 text-gold-300 px-2.5 py-1 rounded-lg font-bold" id="savings-badge">وفر 50 جنيه!</span>
+                        </div>
+
+                        <ul class="space-y-3.5 text-sand-100 font-medium mb-8">
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>وزن صافي 5000 جرام (5 كيلو)</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>تغليف مقوى يحافظ على الثمار أثناء الشحن</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>نخبة أولى منتقاة بعناية فائقة</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="w-6 h-6 rounded-full bg-gold-500/20 text-gold-400 flex items-center justify-center text-sm font-bold">✓</span>
+                                <span>أولوية في التجهيز والشحن السريع</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <button type="button" onclick="selectPackageAndScroll('5kg')" class="w-full py-4 px-6 rounded-2xl bg-gold-500 hover:bg-gold-400 text-date-950 font-black text-lg shadow-lg shadow-gold-500/25 transition-all cursor-pointer">
+                        اطلب عبوة 5 كيلو الآن
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         قسم نموذج الطلب السريع والتأكيد عبر واتساب (Order Form)
+         ===================================================================== -->
+    <section id="order-section" class="py-16 sm:py-24 bg-sand-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-gold-600 font-extrabold text-sm">خطوة واحدة تفصلك عن الاستمتاع بالطعم الأصيل</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-date-900 mt-2">سجل بيانات طلبك الآن</h2>
+                <p class="text-date-700 mt-3 text-base sm:text-lg">املأ البيانات التالية وسنتواصل معك فوراً لتأكيد موعد التوصيل. الدفع عند استلام الطلب.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl border border-sand-200 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- الجانب الأيمن: حقول إدخال البيانات -->
+                    <form id="orderForm" class="lg:col-span-7 p-6 sm:p-10 space-y-5" onsubmit="handleFormSubmit(event)">
+                        
+                        <!-- اختيار نوع العبوة -->
+                        <div>
+                            <label class="block text-sm font-extrabold text-date-900 mb-2">1. اختر حجم العبوة المطلوبة *</label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="packageType" value="1kg" class="peer sr-only" onchange="updateOrderSummary()">
+                                    <div class="p-3.5 rounded-2xl border-2 border-sand-200 peer-checked:border-date-900 peer-checked:bg-sand-100 text-center transition-all">
+                                        <span class="block font-black text-date-900 text-base">عبوة 1 كيلو</span>
+                                        <span class="block text-xs font-bold text-gold-600 mt-0.5" id="radio-price-1kg">120 جنيه</span>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="packageType" value="5kg" class="peer sr-only" checked onchange="updateOrderSummary()">
+                                    <div class="p-3.5 rounded-2xl border-2 border-sand-200 peer-checked:border-date-900 peer-checked:bg-sand-100 text-center transition-all relative">
+                                        <span class="absolute -top-2.5 right-2 bg-gold-500 text-date-950 text-[10px] font-black px-2 py-0.5 rounded-full">توفير</span>
+                                        <span class="block font-black text-date-900 text-base">عبوة 5 كيلو</span>
+                                        <span class="block text-xs font-bold text-gold-600 mt-0.5" id="radio-price-5kg">550 جنيه</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- اختيار الكمية -->
+                        <div>
+                            <label class="block text-sm font-extrabold text-date-900 mb-2">2. الكمية (عدد العبوات) *</label>
+                            <div class="flex items-center gap-4 bg-sand-50 p-2 rounded-2xl border border-sand-200 w-fit">
+                                <button type="button" onclick="changeQuantity(-1)" class="w-10 h-10 rounded-xl bg-white border border-sand-200 text-date-900 font-black text-xl hover:bg-date-900 hover:text-white transition-colors flex items-center justify-center shadow-sm cursor-pointer">-</button>
+                                <input type="number" id="quantity" value="1" min="1" max="50" readonly class="w-12 text-center font-black text-lg bg-transparent text-date-900 focus:outline-none">
+                                <button type="button" onclick="changeQuantity(1)" class="w-10 h-10 rounded-xl bg-white border border-sand-200 text-date-900 font-black text-xl hover:bg-date-900 hover:text-white transition-colors flex items-center justify-center shadow-sm cursor-pointer">+</button>
+                            </div>
+                        </div>
+
+                        <!-- الاسم بالكامل -->
+                        <div>
+                            <label for="customerName" class="block text-sm font-extrabold text-date-900 mb-1.5">3. الاسم بالكامل *</label>
+                            <input type="text" id="customerName" required placeholder="مثال: أحمد محمود محمد" class="w-full px-4 py-3.5 rounded-2xl bg-sand-50 border border-sand-200 focus:border-date-900 focus:bg-white focus:outline-none transition-colors text-date-900 font-medium">
+                        </div>
+
+                        <!-- رقم الهاتف -->
+                        <div>
+                            <label for="customerPhone" class="block text-sm font-extrabold text-date-900 mb-1.5">4. رقم الهاتف (يفضل رقم عليه واتساب) *</label>
+                            <input type="tel" id="customerPhone" required placeholder="مثال: 01012345678" class="w-full px-4 py-3.5 rounded-2xl bg-sand-50 border border-sand-200 focus:border-date-900 focus:bg-white focus:outline-none transition-colors text-date-900 font-medium text-right" dir="ltr">
+                        </div>
+
+                        <!-- المحافظة والعنوان -->
+                        <div>
+                            <label for="customerAddress" class="block text-sm font-extrabold text-date-900 mb-1.5">5. المحافظة والعنوان بالتفصيل *</label>
+                            <textarea id="customerAddress" rows="2" required placeholder="مثال: القاهرة - مدينة نصر - شارع عباس العقاد - عمارة 10" class="w-full px-4 py-3 rounded-2xl bg-sand-50 border border-sand-200 focus:border-date-900 focus:bg-white focus:outline-none transition-colors text-date-900 font-medium"></textarea>
+                        </div>
+
+                        <!-- ملاحظات إضافية -->
+                        <div>
+                            <label for="customerNotes" class="block text-sm font-extrabold text-date-900 mb-1.5">ملاحظات إضافية (اختياري)</label>
+                            <input type="text" id="customerNotes" placeholder="مثال: الاتصال قبل الوصول بساعة" class="w-full px-4 py-3 rounded-2xl bg-sand-50 border border-sand-200 focus:border-date-900 focus:bg-white focus:outline-none transition-colors text-date-900 font-medium">
+                        </div>
+
+                        <!-- أزرار إتمام الطلب -->
+                        <div class="pt-2 space-y-3">
+                            <!-- زر واتساب الأساسي -->
+                            <button type="button" onclick="sendOrderViaWhatsApp()" class="w-full py-4 px-6 rounded-2xl bg-[#25D366] hover:bg-[#20bd5a] text-white font-black text-lg shadow-lg shadow-green-500/20 flex items-center justify-center gap-3 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+                                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                <span>تأكيد الطلب عبر واتساب</span>
+                            </button>
+
+                            <!-- زر تسجيل مباشر في الموقع (بديل في حال عدم وجود واتساب) -->
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-2xl bg-date-900 hover:bg-date-800 text-gold-400 font-bold text-base transition-colors cursor-pointer">
+                                تسجيل الطلب مباشرة بالموقع
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- الجانب الأيسر: ملخص الطلب التفاعلي -->
+                    <div class="lg:col-span-5 bg-date-900 text-sand-50 p-6 sm:p-10 flex flex-col justify-between border-t lg:border-t-0 lg:border-r border-date-800">
+                        <div>
+                            <h3 class="text-xl font-black text-gold-400 pb-4 border-b border-date-800 flex items-center gap-2">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                                <span>ملخص طلبك</span>
+                            </h3>
+
+                            <div class="mt-6 space-y-4 text-sm sm:text-base">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-sand-200">المنتج:</span>
+                                    <span class="font-bold text-white">بلح فاخر - موسم جديد</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-sand-200">حجم العبوة:</span>
+                                    <span class="font-bold text-gold-400" id="summary-package">عبوة 5 كيلو</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-sand-200">سعر العبوة:</span>
+                                    <span class="font-bold text-white" id="summary-unit-price">550 جنيه</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-sand-200">الكمية:</span>
+                                    <span class="font-bold text-white" id="summary-quantity">1 عبوة</span>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-sand-200">طريقة الدفع:</span>
+                                    <span class="font-bold text-green-400">عند الاستلام</span>
+                                </div>
+                            </div>
+
+                            <div class="mt-8 pt-6 border-t border-date-700">
+                                <div class="flex justify-between items-baseline">
+                                    <span class="text-lg font-bold text-sand-100">الإجمالي المطلوب:</span>
+                                    <div class="text-left">
+                                        <span class="text-3xl sm:text-4xl font-black text-gold-400" id="summary-total">550</span>
+                                        <span class="text-sm font-bold text-sand-200 mr-1">جنيه</span>
+                                    </div>
+                                </div>
+                                <p class="text-xs text-sand-200/70 mt-2">* يضاف مصاريف الشحن الرمزية حسب المحافظة ويتم تأكيدها معك هاتفياً.</p>
+                            </div>
+                        </div>
+
+                        <!-- صندوق ضمان الجودة -->
+                        <div class="mt-8 bg-date-800/80 p-4 rounded-2xl border border-gold-500/20 flex items-start gap-3">
+                            <span class="text-2xl">🛡️</span>
+                            <div class="text-xs text-sand-200 leading-relaxed">
+                                <strong class="text-gold-400 block text-sm mb-0.5">ضمان الرضا التام</strong>
+                                يحق لك فحص العبوة والتأكد من جودة البلح عند استلامه من المندوب قبل الدفع.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         نافذة منبثقة (Modal) للتنبيهات وتأكيد الطلب بدلاً من alert()
+         ===================================================================== -->
+    <div id="customModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-date-950/75 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-7 text-center shadow-2xl border border-sand-200 transform transition-all">
+            <div id="modalIcon" class="w-16 h-16 rounded-full bg-green-100 text-green-600 flex items-center justify-center mx-auto mb-4 text-3xl">
+                ✓
+            </div>
+            <h3 id="modalTitle" class="text-2xl font-black text-date-900 mb-2">تم تسجيل طلبك بنجاح!</h3>
+            <p id="modalMessage" class="text-date-700 text-base leading-relaxed mb-6">شكراً لثقتك بنا. سيقوم فريقنا بالتواصل معك قريباً لتأكيد الطلب وموعد التوصيل.</p>
+            <button type="button" onclick="closeModal()" class="w-full py-3.5 rounded-2xl bg-date-900 hover:bg-date-800 text-gold-400 font-bold text-lg transition-colors cursor-pointer">
+                حسناً، فهمت
+            </button>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         التذييل (Footer)
+         ===================================================================== -->
+    <footer class="bg-date-950 text-sand-200 py-12 border-t border-date-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-right">
+                <span class="text-xl font-black text-gold-400 block">خيرات النخيل</span>
+                <p class="text-sm text-sand-200/70 mt-1">أجود أنواع البلح والتمور الفاخرة - محصول الموسم الجديد.</p>
+            </div>
+            
+            <div class="flex items-center gap-6 text-sm font-bold">
+                <a href="#features" class="hover:text-gold-400 transition-colors">المميزات</a>
+                <a href="#packages" class="hover:text-gold-400 transition-colors">الأسعار</a>
+                <a href="#order-section" class="hover:text-gold-400 transition-colors">اطلب الآن</a>
+            </div>
+
+            <div class="text-xs text-sand-200/60 text-center md:text-left">
+                جميع الحقوق محفوظة © <span id="currentYear"></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         البرمجة التفاعلية (JavaScript) - سهلة التعديل جداً
+         ===================================================================== -->
+    <script>
+        /**
+         * =================================================================
+         * إعدادات المتجر (قم بتعديل الأسعار ورقم الواتساب من هنا بسهولة)
+         * =================================================================
+         */
+        const STORE_CONFIG = {
+            // ضع رقم الواتساب الخاص بك هنا بصيغة دولية بدون علامة + (مثال لمصر: 201012345678)
+            whatsappNumber: "201000000000", 
+            
+            // سعر عبوة 1 كيلو بالجنيه
+            price1Kg: 120, 
+            
+            // سعر عبوة 5 كيلو بالجنيه
+            price5Kg: 550, 
+            
+            // العملة المستخدمة
+            currency: "جنيه"
+        };
+
+        // تهيئة الأسعار في الصفحة عند التحميل
+        document.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("currentYear").textContent = new Date().getFullYear();
+            
+            // تحديث الأسعار المعروضة في البطاقات والهيرو
+            document.getElementById("hero-starting-price").textContent = `${STORE_CONFIG.price1Kg} ج.م`;
+            document.getElementById("display-price-1kg").textContent = STORE_CONFIG.price1Kg;
+            document.getElementById("display-price-5kg").textContent = STORE_CONFIG.price5Kg;
+            document.getElementById("radio-price-1kg").textContent = `${STORE_CONFIG.price1Kg} ${STORE_CONFIG.currency}`;
+            document.getElementById("radio-price-5kg").textContent = `${STORE_CONFIG.price5Kg} ${STORE_CONFIG.currency}`;
+
+            // حساب التوفير التلقائي لعبوة 5 كيلو مقارنة بشراء 5 عبوات منفردة
+            const savings = (STORE_CONFIG.price1Kg * 5) - STORE_CONFIG.price5Kg;
+            const savingsBadge = document.getElementById("savings-badge");
+            if (savings > 0) {
+                savingsBadge.textContent = `وفر ${savings} ${STORE_CONFIG.currency}!`;
+                savingsBadge.style.display = "inline-block";
+            } else {
+                savingsBadge.style.display = "none";
+            }
+
+            // تحديث ملخص الطلب الأولي
+            updateOrderSummary();
+        });
+
+        // دالة لاختيار الباقة من بطاقات الأسعار والنزول السلس لنموذج الطلب
+        function selectPackageAndScroll(packageKey) {
+            const radio = document.querySelector(`input[name="packageType"][value="${packageKey}"]`);
+            if (radio) {
+                radio.checked = true;
+                updateOrderSummary();
+            }
+            document.getElementById("order-section").scrollIntoView({ behavior: "smooth" });
+        }
+
+        // دالة تغيير الكمية (+ أو -)
+        function changeQuantity(delta) {
+            const qtyInput = document.getElementById("quantity");
+            let currentQty = parseInt(qtyInput.value) || 1;
+            let newQty = currentQty + delta;
+            if (newQty < 1) newQty = 1;
+            if (newQty > 50) newQty = 50;
+            qtyInput.value = newQty;
+            updateOrderSummary();
+        }
+
+        // دالة تحديث ملخص الطلب وحساب السعر الإجمالي تلقائياً
+        function updateOrderSummary() {
+            const selectedPackage = document.querySelector('input[name="packageType"]:checked').value;
+            const quantity = parseInt(document.getElementById("quantity").value) || 1;
+
+            const is5Kg = selectedPackage === "5kg";
+            const unitPrice = is5Kg ? STORE_CONFIG.price5Kg : STORE_CONFIG.price1Kg;
+            const packageName = is5Kg ? "عبوة 5 كيلو (التوفير)" : "عبوة 1 كيلو";
+            const totalPrice = unitPrice * quantity;
+
+            document.getElementById("summary-package").textContent = packageName;
+            document.getElementById("summary-unit-price").textContent = `${unitPrice} ${STORE_CONFIG.currency}`;
+            document.getElementById("summary-quantity").textContent = `${quantity} عبوة`;
+            document.getElementById("summary-total").textContent = totalPrice;
+        }
+
+        // دالة التحقق من الحقول وإرسال الطلب عبر واتساب
+        function sendOrderViaWhatsApp() {
+            const name = document.getElementById("customerName").value.trim();
+            const phone = document.getElementById("customerPhone").value.trim();
+            const address = document.getElementById("customerAddress").value.trim();
+            const notes = document.getElementById("customerNotes").value.trim();
+
+            if (!name || !phone || !address) {
+                showModal("بيانات ناقصة", "من فضلك أدخل الاسم، رقم الهاتف، والعنوان بالتفصيل لنتمكن من توصيل طلبك.", "⚠️", "bg-amber-100 text-amber-600");
+                return;
+            }
+
+            const selectedPackage = document.querySelector('input[name="packageType"]:checked').value;
+            const quantity = parseInt(document.getElementById("quantity").value) || 1;
+            const is5Kg = selectedPackage === "5kg";
+            const unitPrice = is5Kg ? STORE_CONFIG.price5Kg : STORE_CONFIG.price1Kg;
+            const packageName = is5Kg ? "عبوة 5 كيلو" : "عبوة 1 كيلو";
+            const totalPrice = unitPrice * quantity;
+
+            // صياغة رسالة واتساب احترافية ومنسقة
+            let message = `*طلب جديد - محصول البلح الفاخر* 🌴\n`;
+            message += `--------------------------\n`;
+            message += `👤 *الاسم:* ${name}\n`;
+            message += `📱 *الهاتف:* ${phone}\n`;
+            message += `📍 *العنوان:* ${address}\n`;
+            message += `--------------------------\n`;
+            message += `📦 *العبوة:* ${packageName}\n`;
+            message += `🔢 *الكمية:* ${quantity}\n`;
+            message += `💰 *الإجمالي:* ${totalPrice} ${STORE_CONFIG.currency}\n`;
+            if (notes) {
+                message += `📝 *ملاحظات:* ${notes}\n`;
+            }
+            message += `--------------------------\n`;
+            message += `يرجى تأكيد موعد التوصيل. شكراً لكم!`;
+
+            const whatsappUrl = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, "_blank");
+        }
+
+        // دالة التعامل مع زر التسجيل المباشر في الموقع
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById("customerName").value.trim();
+            showModal(
+                `شكراً لك يا ${name}!`,
+                "تم استلام بيانات طلبك بنجاح. سيتواصل معك أحد ممثلي خدمة العملاء خلال ساعات قليلة لتأكيد الطلب وموعد التوصيل.",
+                "✓",
+                "bg-green-100 text-green-600"
+            );
+            document.getElementById("orderForm").reset();
+            updateOrderSummary();
+        }
+
+        // دوال التحكم في النافذة المنبثقة (Modal)
+        function showModal(title, message, icon, iconClasses) {
+            const modal = document.getElementById("customModal");
+            const modalIcon = document.getElementById("modalIcon");
+            document.getElementById("modalTitle").textContent = title;
+            document.getElementById("modalMessage").textContent = message;
+            modalIcon.textContent = icon;
+            modalIcon.className = `w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl ${iconClasses}`;
+            
+            modal.classList.remove("hidden");
+            modal.classList.add("flex");
+        }
+
+        function closeModal() {
+            const modal = document.getElementById("customModal");
+            modal.classList.add("hidden");
+            modal.classList.remove("flex");
+        }
+    </script>
+</body>
+</html>
